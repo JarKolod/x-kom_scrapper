@@ -1,0 +1,7 @@
+requests
+beautifulsoup4
+lxml
+tqdm
+selenium
+webdriver-manager
+playwright
